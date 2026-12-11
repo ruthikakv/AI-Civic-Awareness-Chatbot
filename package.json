@@ -1,0 +1,14 @@
+{
+  "name": "ai-civic-awareness-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Civic Awareness Chatbot - Full-stack educational web application powered by React, Express, and Google Gemini API",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm run start --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "dev": "node -e \"const { spawn } = require('child_process'); const opts = { stdio: 'inherit', shell: true }; const b = spawn('npm', ['run', 'dev', '--prefix', 'backend'], opts); const f = spawn('npm', ['run', 'dev', '--prefix', 'frontend'], opts); process.on('SIGINT', () => { b.kill(); f.kill(); process.exit(); });\""
+  }
+}
